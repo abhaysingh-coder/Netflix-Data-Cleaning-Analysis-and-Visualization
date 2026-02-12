@@ -40,14 +40,15 @@ The main objectives of this project are:
 ---
 
 ## 📂 Project Structure
-Netflix-Data-Cleaning-Analysis-and-Visualization/
-│
-├── Source Code.ipynb # Jupyter Notebook with code for analysis
-├── data.csv # Netflix dataset file
-├── Netflix Data_ Cleaning, Analysis and Visualization_ (Data Analyst).pdf # Report with insights
-├── netflix.png # Asset image
-├── send.png # Asset image
-└── README.md # Project documentation
+
+      Netflix-Data-Cleaning-Analysis-and-Visualization/
+      │
+      ├── Source Code.ipynb # Jupyter Notebook with code for analysis
+      ├── data.csv # Netflix dataset file
+      ├── Netflix Data_ Cleaning, Analysis and Visualization_ (Data Analyst).pdf # Report with insights
+      ├── netflix.png # Asset image
+      ├── send.png # Asset image
+      └── README.md # Project documentation
 
 ---
 

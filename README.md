@@ -80,7 +80,6 @@ Netflix-Data-Cleaning-Analysis-and-Visualization/
 3. Open the Jupyter Notebook
 4. Execute the cells to reproduce analysis
 
-```bash
 git clone https://github.com/abhaysingh-coder/Netflix-Data-Cleaning-Analysis-and-Visualization.git
 cd Netflix-Data-Cleaning-Analysis-and-Visualization
 jupyter notebook "Source Code.ipynb"

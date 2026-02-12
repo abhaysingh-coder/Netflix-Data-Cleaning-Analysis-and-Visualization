@@ -86,7 +86,7 @@ jupyter notebook "Source Code.ipynb"
 
 ---
 
-🎯 Key Insights (Example)
+## 🎯 Key Insights (Example)
 
 * The analysis uncovers patterns such as:
 * Distribution of Netflix content types (Movies vs TV Shows)
@@ -97,7 +97,7 @@ jupyter notebook "Source Code.ipynb"
 
 ---
 
-📈 Future Enhancements
+## 📈 Future Enhancements
 
 * Convert analysis into a dashboard
 * Support interactive visualization (e.g. with Plotly)
@@ -106,13 +106,13 @@ jupyter notebook "Source Code.ipynb"
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Abhay Singh
 Data Analytics Enthusiast
 
 ---
 
-📜 License
+## 📜 License
 
 This project is shared for educational and learning purposes.
